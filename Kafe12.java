@@ -14,6 +14,8 @@ public static int jumlahMenu() {
 }
 public static void main(String[] args) {
     Menu();
+    Menu();
+    Menu();
     int totalMenu=jumlahMenu();
     System.out.println("Pilihan menu ada "+ totalMenu + " jenis");
 }
