@@ -9,6 +9,11 @@ public static void Menu() {
     System.out.println("===========================");
     System.out.println("Silakan pilih menu yang Anda inginkan.");
 }   
+public static int jumlahMenu() {
+    return 6;
+}
 public static void main(String[] args) {
     Menu();
+    int totalMenu=jumlahMenu();
+    System.out.println("Pilihan menu ada "+ totalMenu + " jenis");
 }
