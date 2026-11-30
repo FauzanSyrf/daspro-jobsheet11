@@ -1,3 +1,13 @@
+public static int jumlahMenu() {
+    return 6;
+}
+public static void main(String[] args) {
+    Menu();
+    Menu();
+    Menu();
+    int totalMenu=jumlahMenu();
+    System.out.println("Pilihan menu ada "+ totalMenu + " jenis");
+}
 public static void Menu() {
     System.out.println("===== MENU RESTO KAFE =====");
     System.out.println("1. Kopi Hitam - Rp 15,000");
@@ -9,13 +19,3 @@ public static void Menu() {
     System.out.println("===========================");
     System.out.println("Silakan pilih menu yang Anda inginkan.");
 }   
-public static int jumlahMenu() {
-    return 6;
-}
-public static void main(String[] args) {
-    Menu();
-    Menu();
-    Menu();
-    int totalMenu=jumlahMenu();
-    System.out.println("Pilihan menu ada "+ totalMenu + " jenis");
-}
