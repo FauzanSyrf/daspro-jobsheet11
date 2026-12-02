@@ -1,45 +1,29 @@
-import java.util.Scanner;
-
 public class HitungBalok12 {
-    static int hitungLuas(int pjg, int lb) {
-        int Luas = pjg * lb;
-        return Luas;
-    }
-
-    static int hitungVolume(int tinggi, int a, int b) {
-        int volume = hitungLuas(a, b) * tinggi;
-        return volume;
-    }
-
     public static void main(String[] args) {
-        Scanner input = new Scanner(System.in);
-        int L, vol, Lp;
+        // Balok 1: p = 4, l = 3, t = 5
+        int p1 = 4, l1 = 3, t1 = 5;
+        int lp1 = 2 * ((p1 * l1) + (p1 * t1) + (l1 * t1));
+        int vol1 = p1 * l1 * t1;
+        System.out.println("=== Balok ke-1 (" + p1 + " x " + l1 + " x " + t1 + ") ===");
+        System.out.println("Luas Permukaan : " + lp1);
+        System.out.println("Volume         : " + vol1);
+        System.out.println();
 
-       int[][] balok = {
-            {4, 3, 5},   
-            {6, 4, 2},   
-            {10, 5, 3}   
-        };
+        // Balok 2: p = 6, l = 4, t = 2
+        int p2 = 6, l2 = 4, t2 = 2;
+        int lp2 = 2 * ((p2 * l2) + (p2 * t2) + (l2 * t2));
+        int vol2 = p2 * l2 * t2;
+        System.out.println("=== Balok ke-2 (" + p2 + " x " + l2 + " x " + t2 + ") ===");
+        System.out.println("Luas Permukaan : " + lp2);
+        System.out.println("Volume         : " + vol2);
+        System.out.println();
 
-        for (int i = 0; i < balok.length; i++) {
-            int p = balok[i][0];
-            int l = balok[i][1];
-            int t = balok[i][2];
-
-        L = hitungLuas(p, l);
-        System.out.println("Luas Persegi Panjang adalah " + L);
-
-        vol = hitungVolume(t, p, l);
-        System.out.println("Volume Balok adalah " + vol);
-
-        Lp = hitungLuasPermukaanBalok(p, l, t);
-        System.out.println("Luas permukaan balok adalah "+ Lp);
-
-        input.close();
-    }
-    }
-    public static int hitungLuasPermukaanBalok(int p, int l, int t) {
-        int luasPermukaan = 2 * (hitungLuas(p, l) + hitungLuas(p, t)+ hitungLuas(l, t));
-        return luasPermukaan;
+        // Balok 3: p = 10, l = 5, t = 3
+        int p3 = 10, l3 = 5, t3 = 3;
+        int lp3 = 2 * ((p3 * l3) + (p3 * t3) + (l3 * t3));
+        int vol3 = p3 * l3 * t3;
+        System.out.println("=== Balok ke-3 (" + p3 + " x " + l3 + " x " + t3 + ") ===");
+        System.out.println("Luas Permukaan : " + lp3);
+        System.out.println("Volume         : " + vol3);
     }
 }
